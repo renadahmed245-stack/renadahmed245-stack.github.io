@@ -1,0 +1,6 @@
+Python 3.13.5 Linux-6.18.64-x86_64-with-glibc2.41
+SHA-256 ebaac81774b81a837898c13fb5536508c1fb1ac1cb5de0f9e7c97ecdd60321ee
+IPv4 192.0.2.10 -> 192.0.2.53
+UDP ports (53000, 53)
+DNS query example.test
+Capture epoch 1760000000

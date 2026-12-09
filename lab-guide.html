@@ -1,0 +1,6 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width"><h1>Renad Ahmed — Personal lab execution</h1><p>Download the dataset and script from the portfolio. Open Google Colab and create a notebook. Run:</p><pre>from google.colab import files
+files.upload()</pre><p>Upload both files, then run:</p><pre>import hashlib, subprocess
+before = hashlib.sha256(open('synthetic.pcap','rb').read()).hexdigest()
+subprocess.run(['python','analyze.py'],check=True)
+after = hashlib.sha256(open('synthetic.pcap','rb').read()).hexdigest()
+print(before, after, before == after)</pre><p>Capture your own screenshots and short recording. Ask another team to test the guide, document feedback and revise it. No personal evidence supplied yet.</p><a href="index.html">Return</a>
